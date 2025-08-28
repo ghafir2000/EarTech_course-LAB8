@@ -9,6 +9,7 @@ https://learn.microsoft.com/azure/ai-services/document-intelligence/quickstarts/
 from azure.core.credentials import AzureKeyCredential
 from azure.ai.documentintelligence import DocumentIntelligenceClient
 from azure.ai.documentintelligence.models import AnalyzeDocumentRequest
+import os
 import numpy as np
 
 """
@@ -17,7 +18,9 @@ secure methods to store and access your credentials. For more information, see
 https://docs.microsoft.com/en-us/azure/cognitive-services/cognitive-services-security?tabs=command-line%2Ccsharp#environment-variables-and-application-configuration
 """
 endpoint = "https://ahmadaihub9454913977.cognitiveservices.azure.com/"
-key = "##"
+key = os.getenv("AZURE_OPENAI_API_KEY")
+
+
 
 def format_bounding_box(bounding_box):
     if not bounding_box:
