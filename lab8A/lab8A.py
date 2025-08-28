@@ -17,7 +17,7 @@ secure methods to store and access your credentials. For more information, see
 https://docs.microsoft.com/en-us/azure/cognitive-services/cognitive-services-security?tabs=command-line%2Ccsharp#environment-variables-and-application-configuration
 """
 endpoint = "https://ahmadaihub9454913977.cognitiveservices.azure.com/"
-key = "13DchR1o2CP47n0g5zooMIj1mB9RUnJa4dB9zklNIB32cvVGKO4VJQQJ99BHACYeBjFXJ3w3AAAAACOG7AAC"
+key = "##"
 
 def format_bounding_box(bounding_box):
     if not bounding_box:
