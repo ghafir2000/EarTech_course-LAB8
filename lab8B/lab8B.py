@@ -6,8 +6,8 @@ from openai import AzureOpenAI
 endpoint = os.getenv("ENDPOINT_URL", "https://ahmadaihub9454913977.openai.azure.com/")
 deployment = os.getenv("DEPLOYMENT_NAME", "gpt-4.1")
 search_endpoint = os.getenv("SEARCH_ENDPOINT", "https://ahmadaisearch2.search.windows.net/")
-search_key = os.getenv("SEARCH_KEY", "ck1iig0JTz84X51I7q030Te5wTKUy1v9YWTiMGkPBeAzSeCqqtTE")
-subscription_key = os.getenv("AZURE_OPENAI_API_KEY", "13DchR1o2CP47n0g5zooMIj1mB9RUnJa4dB9zklNIB32cvVGKO4VJQQJ99BHACYeBjFXJ3w3AAAAACOG7AAC")
+search_key = os.getenv("SEARCH_KEY", "##")
+subscription_key = os.getenv("AZURE_OPENAI_API_KEY", "##")
 
 # Initialize Azure OpenAI client with key-based authentication
 client = AzureOpenAI(
